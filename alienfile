@@ -1,11 +1,11 @@
 use alienfile;
 use version;
 
-plugin 'PkgConfig' => 'raylib';
+plugin 'PkgConfig' => (pkg_name => 'raylib', atleast_version => '6.0');
 
 share {
     plugin Download => (
-        url => 'https://github.com/raysan5/raylib/archive/refs/tags/5.5.tar.gz'
+        url => 'https://github.com/raysan5/raylib/archive/refs/tags/6.2.tar.gz'
     );
 
     plugin Extract => 'tar.gz';
