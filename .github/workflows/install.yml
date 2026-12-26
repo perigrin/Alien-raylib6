@@ -40,12 +40,14 @@ jobs:
                                   libwayland-dev \
                                   libxkbcommon-dev
 
-      - name: Install Path::Tiny (it fails on windows)
+      - name: Install Path::Tiny and PkgConfig (their tests fail on windows)
         uses: perl-actions/install-with-cpanm@v1.7
         if: runner.os == 'Windows'
         with:
           tests: false
-          install: Path::Tiny
+          install: |
+            Path::Tiny
+            PkgConfig
 
       - name: Build and Test
         uses: perl-actions/install-with-cpanm@v1.7
