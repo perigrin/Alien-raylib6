@@ -15,6 +15,7 @@ t/00-report-prereqs.t
 t/header.t
 t/init.t
 t/libs.t
+t/raylib6.t
 xt/author/00-compile.t
 xt/author/eol.t
 xt/author/minimum-version.t

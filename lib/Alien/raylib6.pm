@@ -1,7 +1,7 @@
 use strict;
 use warnings;
 package Alien::raylib6;
-our $VERSION = '0.03'; # VERSION
+our $VERSION = '0.01'; # VERSION
 
 use parent 'Alien::Base';
 
@@ -14,11 +14,11 @@ __END__
 
 =head1 NAME
 
-Alien::raylib6 - Alien distribution for raylib video game engine, version 5 and above
+Alien::raylib6 - Alien distribution for raylib video game engine, version 6 and above
 
 =head1 ABSTRACT
 
-Alien distribution for Raylib version 5.5
+Alien distribution for Raylib version 6.2
 
 =head1 VERSION
 
@@ -27,7 +27,7 @@ version 0.01
 =head1 USAGE
 
 Use L<Raylib::FFI>, which wraps this, instead. Otherwise, just use it like any
-other Alien distro. Currently wraps raylib 5.5.
+other Alien distro. Currently wraps raylib 6.2.
 
 =head1 System requirements
 
@@ -47,6 +47,8 @@ pull request.
 L<http://github.com/perigrin/Alien-raylib6>
 
 =head1 SEE ALSO
+
+L<Alien::raylib5> for raylib 5.5
 
 L<http://github.com/athreef/Alien-raylib>
 
